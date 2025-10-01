@@ -19,16 +19,19 @@ KPIs Dashboard
 
 Shows key metrics like average salary, total bonus, and headcount
 
+![KPI'S](KPI'S.png)
 
 Top 5 Companies Analysis
 
 Compares compensation and benefits among top 5 companies
 
+![Top_5_Company_Analysis](Top_5_Company_Analysis.png)
 
 Additional Analysis
 
 Other trends like bonus distribution, pay gaps, and outliers
 
+![Additional_Anlysis](Additional_Anlysis.png)
 
 Technologies Used
 
